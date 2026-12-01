@@ -8,6 +8,10 @@ description: "Overview and documentation pointers for the BlastmasterOS project.
 
 [BlastmasterOS source repository](https://github.com/Blastmaster-Fixup-and-Kleanup-Crew/BlastmasterOS)
 
+## Current 1.0 development build
+
+The current development build recorded for the BlastmasterOS 1.0 track is **Build 67**, with **Windows Server 2003** as its current target. See the [BlastmasterOS 1.0 page and build register]({{ '/wiki/blastmasteros-1-0' | relative_url }}) for the build index and status notes. The target designation is not, by itself, a compatibility certification or a public release announcement.
+
 ## Project goals
 
 The project aims to develop a familiar desktop-oriented operating-system experience while evolving its own components and tooling. The exact state of individual features can change as development progresses.
