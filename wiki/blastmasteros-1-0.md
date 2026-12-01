@@ -5,8 +5,6 @@ permalink: /wiki/blastmasteros-1-0
 description: "The BlastmasterOS 1.0 development series, current build information, target platform, and build register."
 last_reviewed: "December 1, 2026"
 ---
-# BlastmasterOS 1.0
-
 **BlastmasterOS 1.0** is the product/version track documented on this page. This article records the current development build and the target operating-system platform. A build number identifies a development snapshot; it does not, by itself, mean that a public release is available.
 
 <blockquote>
