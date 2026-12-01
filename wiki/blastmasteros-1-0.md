@@ -40,76 +40,10 @@ See the source repository's [README](https://github.com/Blastmaster-Fixup-and-Kl
 
 ## Build register
 
-This is the initial build-number register for the 1.0 development series. Build 67 is the current build supplied for this page. Earlier numbers are listed as historical slots so that verified dates, changes, and test results can be added over time; this table does **not** invent changelogs or claim that each build was publicly released.
+The 1.0 build register currently tracks only the active development build. Earlier build numbers are omitted until verified historical records are ready to publish.
 
 | Build | Record | Target |
 | --- | --- | --- |
-| Build 1 | Historical build — notes pending | Not yet recorded |
-| Build 2 | Historical build — notes pending | Not yet recorded |
-| Build 3 | Historical build — notes pending | Not yet recorded |
-| Build 4 | Historical build — notes pending | Not yet recorded |
-| Build 5 | Historical build — notes pending | Not yet recorded |
-| Build 6 | Historical build — notes pending | Not yet recorded |
-| Build 7 | Historical build — notes pending | Not yet recorded |
-| Build 8 | Historical build — notes pending | Not yet recorded |
-| Build 9 | Historical build — notes pending | Not yet recorded |
-| Build 10 | Historical build — notes pending | Not yet recorded |
-| Build 11 | Historical build — notes pending | Not yet recorded |
-| Build 12 | Historical build — notes pending | Not yet recorded |
-| Build 13 | Historical build — notes pending | Not yet recorded |
-| Build 14 | Historical build — notes pending | Not yet recorded |
-| Build 15 | Historical build — notes pending | Not yet recorded |
-| Build 16 | Historical build — notes pending | Not yet recorded |
-| Build 17 | Historical build — notes pending | Not yet recorded |
-| Build 18 | Historical build — notes pending | Not yet recorded |
-| Build 19 | Historical build — notes pending | Not yet recorded |
-| Build 20 | Historical build — notes pending | Not yet recorded |
-| Build 21 | Historical build — notes pending | Not yet recorded |
-| Build 22 | Historical build — notes pending | Not yet recorded |
-| Build 23 | Historical build — notes pending | Not yet recorded |
-| Build 24 | Historical build — notes pending | Not yet recorded |
-| Build 25 | Historical build — notes pending | Not yet recorded |
-| Build 26 | Historical build — notes pending | Not yet recorded |
-| Build 27 | Historical build — notes pending | Not yet recorded |
-| Build 28 | Historical build — notes pending | Not yet recorded |
-| Build 29 | Historical build — notes pending | Not yet recorded |
-| Build 30 | Historical build — notes pending | Not yet recorded |
-| Build 31 | Historical build — notes pending | Not yet recorded |
-| Build 32 | Historical build — notes pending | Not yet recorded |
-| Build 33 | Historical build — notes pending | Not yet recorded |
-| Build 34 | Historical build — notes pending | Not yet recorded |
-| Build 35 | Historical build — notes pending | Not yet recorded |
-| Build 36 | Historical build — notes pending | Not yet recorded |
-| Build 37 | Historical build — notes pending | Not yet recorded |
-| Build 38 | Historical build — notes pending | Not yet recorded |
-| Build 39 | Historical build — notes pending | Not yet recorded |
-| Build 40 | Historical build — notes pending | Not yet recorded |
-| Build 41 | Historical build — notes pending | Not yet recorded |
-| Build 42 | Historical build — notes pending | Not yet recorded |
-| Build 43 | Historical build — notes pending | Not yet recorded |
-| Build 44 | Historical build — notes pending | Not yet recorded |
-| Build 45 | Historical build — notes pending | Not yet recorded |
-| Build 46 | Historical build — notes pending | Not yet recorded |
-| Build 47 | Historical build — notes pending | Not yet recorded |
-| Build 48 | Historical build — notes pending | Not yet recorded |
-| Build 49 | Historical build — notes pending | Not yet recorded |
-| Build 50 | Historical build — notes pending | Not yet recorded |
-| Build 51 | Historical build — notes pending | Not yet recorded |
-| Build 52 | Historical build — notes pending | Not yet recorded |
-| Build 53 | Historical build — notes pending | Not yet recorded |
-| Build 54 | Historical build — notes pending | Not yet recorded |
-| Build 55 | Historical build — notes pending | Not yet recorded |
-| Build 56 | Historical build — notes pending | Not yet recorded |
-| Build 57 | Historical build — notes pending | Not yet recorded |
-| Build 58 | Historical build — notes pending | Not yet recorded |
-| Build 59 | Historical build — notes pending | Not yet recorded |
-| Build 60 | Historical build — notes pending | Not yet recorded |
-| Build 61 | Historical build — notes pending | Not yet recorded |
-| Build 62 | Historical build — notes pending | Not yet recorded |
-| Build 63 | Historical build — notes pending | Not yet recorded |
-| Build 64 | Historical build — notes pending | Not yet recorded |
-| Build 65 | Historical build — notes pending | Not yet recorded |
-| Build 66 | Historical build — notes pending | Not yet recorded |
 | Build 67 | **Current build** — development snapshot | Windows Server 2003 |
 
 ### Build record template
